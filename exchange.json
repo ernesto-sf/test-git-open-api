@@ -1,0 +1,10 @@
+{
+  "main": "test-openapi-oas.json",
+  "name": "test-openapi-oas",
+  "groupId": "6d80723b-186c-47ee-982b-5c885b10464f",
+  "assetId": "test-openapi-oas",
+  "version": "1.0.0",
+  "classifier": "oas",
+  "tags": [],
+  "descriptorVersion": "1.0.0"
+}
